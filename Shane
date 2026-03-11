@@ -1,0 +1,292 @@
+STEP 1 — CREATE FOLDER
+
+Create folder:
+
+bigboy-site
+
+Inside create files:
+
+index.html
+products.html
+atv.html
+scooters.html
+contact.html
+about.html
+style.css
+
+
+--------------------------------------------------
+STEP 2 — style.css
+--------------------------------------------------
+
+body{
+margin:0;
+font-family:Arial;
+background:#111;
+color:white;
+}
+
+header{
+background:black;
+padding:15px;
+text-align:center;
+color:orange;
+font-size:28px;
+}
+
+nav{
+background:#222;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-size:18px;
+}
+
+section{
+padding:20px;
+}
+
+.card{
+background:#1c1c1c;
+padding:15px;
+margin:10px;
+border-radius:10px;
+}
+
+button{
+background:orange;
+border:none;
+padding:10px;
+cursor:pointer;
+}
+
+footer{
+background:black;
+padding:20px;
+text-align:center;
+margin-top:20px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:green;
+color:white;
+padding:10px;
+border-radius:10px;
+}
+
+
+
+--------------------------------------------------
+STEP 3 — index.html
+--------------------------------------------------
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Big Boy Scooters Goodwood</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+Big Boy Scooters Goodwood
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="atv.html">ATV</a>
+<a href="scooters.html">Scooters</a>
+<a href="contact.html">Contact</a>
+<a href="about.html">About</a>
+</nav>
+
+<section>
+
+<h2>Welcome</h2>
+
+<p>Sales of Big Boy scooters, ATVs and parts.</p>
+
+<div class="card">CRX110 ATV</div>
+<div class="card">Puma 110</div>
+<div class="card">Roamer</div>
+<div class="card">Slingshot 125</div>
+
+</section>
+
+<a class="whatsapp" href="https://wa.me/27700000000">
+WhatsApp
+</a>
+
+<footer>
+
+72 Voortrekker Road Goodwood  
+tsmotorcycles@gmail.com
+
+</footer>
+
+</body>
+</html>
+
+
+
+--------------------------------------------------
+STEP 4 — products.html
+--------------------------------------------------
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Products</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>Products</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+
+<div class="card">Big Boy CRX110 ATV</div>
+<div class="card">Big Boy Puma 110</div>
+<div class="card">Big Boy Roamer</div>
+<div class="card">Gomoto 150</div>
+<div class="card">Big Boy Slingshot</div>
+<div class="card">Big Boy CrossOver</div>
+<div class="card">Big Boy Revival</div>
+
+</section>
+
+</body>
+</html>
+
+
+
+--------------------------------------------------
+STEP 5 — atv.html
+--------------------------------------------------
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>ATV</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>ATV Models</header>
+
+<section>
+
+<div class="card">CRX110</div>
+<div class="card">Puma 110</div>
+<div class="card">Roamer</div>
+<div class="card">Gomoto 150</div>
+
+</section>
+
+</body>
+</html>
+
+
+
+--------------------------------------------------
+STEP 6 — scooters.html
+--------------------------------------------------
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Scooters</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>Scooters</header>
+
+<section>
+
+<div class="card">Slingshot 125</div>
+<div class="card">CrossOver</div>
+<div class="card">Revival 125</div>
+<div class="card">Revival 150</div>
+
+</section>
+
+</body>
+</html>
+
+
+
+--------------------------------------------------
+STEP 7 — contact.html
+--------------------------------------------------
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>Contact</header>
+
+<section>
+
+<p>72 Voortrekker Road Goodwood</p>
+
+<p>Email: tsmotorcycles@gmail.com</p>
+
+<p>Mon–Fri 08:00–17:00</p>
+<p>Sat 08:00–13:00</p>
+<p>Sun Closed</p>
+
+</section>
+
+</body>
+</html>
+
+
+
+--------------------------------------------------
+STEP 8 — about.html
+--------------------------------------------------
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>About</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>About</header>
+
+<section>
+
+<p>We sell Big Boy scooters, ATVs and parts in Goodwood.</p>
+
+</section>
+
+</body>
+</html>
